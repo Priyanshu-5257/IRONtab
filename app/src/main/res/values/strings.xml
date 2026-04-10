@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IronTab</string>
+    <string name="enter_url">Enter URL to inspect</string>
+    <string name="go">Go</string>
+    <string name="error_invalid_url">Invalid URL</string>
+    <string name="loading">Loading...</string>
+    <string name="close">Close</string>
+    <string name="new_tab">New Tab</string>
+    <string name="security_notice">IronTab - Secure Link Inspector</string>
+</resources>
